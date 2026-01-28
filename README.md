@@ -1,6 +1,8 @@
-# Project Vista - Cloud-Based Task Manager
+# Project Vista - Role-Based Task Manager
 
-**Project Vista** is a modular, secure, and scalable cloud-based task management system designed to enhance team productivity and streamline project workflows.
+**Project Vista** is a modular, secure, and scalable Role-based task management system designed to enhance team productivity and streamline project workflows.
+
+Project -- https://project-manager-frontend-nine.vercel.app/
 
 ##  Overview
 
